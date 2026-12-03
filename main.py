@@ -16,7 +16,7 @@ for l in U:
 T=[]
 for w in W(c['message']):
  if N(w)and w not in T:T+=[w]
-r=f"oh {c['name']}, {M[c['mood']]}!"
+r=f"oh {c['name']}, {M.get(c['mood'],'love')}!"
 if R:r+=' i remember '+' '.join(R)+'.'
 if L:
  p=[w.lower()for w in W(L[-1])]
